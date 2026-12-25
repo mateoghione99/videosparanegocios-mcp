@@ -1,0 +1,37 @@
+{
+  "name": "videosparanegocios-mcp",
+  "version": "2.0.0",
+  "description": "Official MCP server bridge & CLI for VideosParaNegocios — turn 1 phone photo into an HD studio photo + 5 AI commercial videos with neural voiceover (16 countries + B2B white-label API).",
+  "type": "module",
+  "bin": {
+    "videosparanegocios-mcp": "./bin/mcp-bridge.mjs"
+  },
+  "scripts": {
+    "start": "node ./bin/mcp-bridge.mjs",
+    "test": "node ./test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "ai-video",
+    "product-video",
+    "ecommerce",
+    "marketing",
+    "ugc",
+    "meta-ads",
+    "tiktok-ads",
+    "argentina",
+    "latam",
+    "videosparanegocios"
+  ],
+  "homepage": "https://videosparanegocios.com.ar/mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mateoghione99/videosparanegocios-mcp.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
