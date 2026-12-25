@@ -1,7 +1,7 @@
 {
   "name": "videosparanegocios-mcp",
-  "version": "2.0.0",
-  "description": "Official MCP server bridge & CLI for VideosParaNegocios — turn 1 phone photo into an HD studio photo + 5 AI commercial videos with neural voiceover (16 countries + B2B white-label API).",
+  "version": "2.1.0",
+  "description": "Official MCP server bridge & CLI for VideosParaNegocios — turn 1 product photo into 3 distinct video ads (one with an AI-generated presenter who speaks), a story, a longer cut and 4 photos (16 countries + B2B white-label API).",
   "type": "module",
   "bin": {
     "videosparanegocios-mcp": "./bin/mcp-bridge.mjs"

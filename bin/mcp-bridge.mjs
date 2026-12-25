@@ -26,7 +26,7 @@ async function forward(rawLine) {
       headers: {
         'Content-Type': 'application/json',
         Accept: 'application/json',
-        'User-Agent': 'videosparanegocios-mcp/2.0.0',
+        'User-Agent': 'videosparanegocios-mcp/2.1.0',
       },
       body: JSON.stringify(parsed),
       signal: AbortSignal.timeout(30_000),

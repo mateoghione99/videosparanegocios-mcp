@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.mateoghione99/videosparanegocios-mcp",
   "title": "VideosParaNegocios AI Commercial Studio",
-  "description": "Turn 1 smartphone photo into 1 HD studio photo + 5 AI commercial videos with neural voiceover.",
+  "description": "Turn 1 product photo into 3 distinct video ads, one with a talking AI presenter, plus 4 photos.",
   "websiteUrl": "https://videosparanegocios.com.ar/mcp",
   "repository": {
     "url": "https://github.com/mateoghione99/videosparanegocios-mcp",
     "source": "github"
   },
-  "version": "2.0.0",
+  "version": "2.1.0",
   "remotes": [
     {
       "type": "streamable-http",
