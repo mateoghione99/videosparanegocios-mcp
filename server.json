@@ -1,8 +1,9 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
-  "name": "ar.com.videosparanegocios/studio",
-  "description": "Turn 1 smartphone product photo into an HD studio photo + 5 AI commercial videos with neural voiceover (16 Spanish-speaking countries + global USD). Includes pricing, ROI, storyboards, samples, and B2B white-label renders.",
-  "status": "active",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mateoghione99/videosparanegocios-mcp",
+  "title": "VideosParaNegocios AI Commercial Studio",
+  "description": "Turn 1 smartphone photo into 1 HD studio photo + 5 AI commercial videos with neural voiceover.",
+  "websiteUrl": "https://videosparanegocios.com.ar/mcp",
   "repository": {
     "url": "https://github.com/mateoghione99/videosparanegocios-mcp",
     "source": "github"
