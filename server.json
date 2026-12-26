@@ -3,16 +3,16 @@
   "name": "io.github.mateoghione99/videosparanegocios-mcp",
   "title": "VideosParaNegocios AI Commercial Studio",
   "description": "Turn 1 product photo into 3 distinct video ads, one with a talking AI presenter, plus 4 photos.",
-  "websiteUrl": "https://videosparanegocios.com.ar/mcp",
+  "websiteUrl": "https://videosparanegocios.com/mcp",
   "repository": {
     "url": "https://github.com/mateoghione99/videosparanegocios-mcp",
     "source": "github"
   },
-  "version": "2.1.0",
+  "version": "2.1.1",
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://videosparanegocios.com.ar/api/mcp"
+      "url": "https://videosparanegocios.com/api/mcp"
     }
   ]
 }

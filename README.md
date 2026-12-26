@@ -1,14 +1,14 @@
 # VideosParaNegocios MCP Server
 
-Official **Model Context Protocol (MCP)** server and zero-dependency stdio bridge for **[VideosParaNegocios](https://videosparanegocios.com.ar/)** — turn **1 product photo** into **3 video ads that do not look alike**: an AI-generated person who presents your product on camera and speaks like people in your country, a cinematic product ad, and one that opens as a chat. Each campaign also includes a story, a longer cut, a clean video and 4 photos. No shoot, and nobody has to appear on camera.
+Official **Model Context Protocol (MCP)** server and zero-dependency stdio bridge for **[VideosParaNegocios](https://videosparanegocios.com/)** — turn **1 product photo** into **3 video ads that do not look alike**: an AI-generated person who presents your product on camera and speaks like people in your country, a cinematic product ad, and one that opens as a chat. Each campaign also includes a story, a longer cut, a clean video and 4 photos. No shoot, and nobody has to appear on camera.
 
 Built for **e-commerce brands, local businesses, community managers, and marketing agencies** across **16 Spanish-speaking countries + global USD** (Mercado Pago, dLocal Go local methods, PayPal).
 
-- **Live Remote MCP Endpoint (Streamable HTTP, no API key required for public tools):** `https://videosparanegocios.com.ar/api/mcp`
-- **MCP Discovery Card:** `https://videosparanegocios.com.ar/.well-known/mcp.json`
-- **Free preview with your own photo:** [https://videosparanegocios.com.ar/](https://videosparanegocios.com.ar/)
-- **OpenAPI v1 (B2B REST API):** [https://videosparanegocios.com.ar/api/v1/openapi.json](https://videosparanegocios.com.ar/api/v1/openapi.json)
-- **LLM Documentation (`llms.txt`):** [https://videosparanegocios.com.ar/llms.txt](https://videosparanegocios.com.ar/llms.txt)
+- **Live Remote MCP Endpoint (Streamable HTTP, no API key required for public tools):** `https://videosparanegocios.com/api/mcp`
+- **MCP Discovery Card:** `https://videosparanegocios.com/.well-known/mcp.json`
+- **Free preview with your own photo:** [https://videosparanegocios.com/](https://videosparanegocios.com/)
+- **OpenAPI v1 (B2B REST API):** [https://videosparanegocios.com/api/v1/openapi.json](https://videosparanegocios.com/api/v1/openapi.json)
+- **LLM Documentation (`llms.txt`):** [https://videosparanegocios.com/llms.txt](https://videosparanegocios.com/llms.txt)
 
 ---
 
@@ -33,7 +33,7 @@ Built for **e-commerce brands, local businesses, community managers, and marketi
 {
   "mcpServers": {
     "videosparanegocios": {
-      "url": "https://videosparanegocios.com.ar/api/mcp"
+      "url": "https://videosparanegocios.com/api/mcp"
     }
   }
 }
@@ -70,10 +70,10 @@ Every product delivers a ZIP with **6 MP4 videos** (`01-anuncio-persona`, `02-an
 | **Pack 4** | 4 full campaigns | AR$ 29.900 | US$ 20 | E-commerce catalogs & restaurants |
 | **Pack 12 B2B (White-Label)** | 12 full campaigns, no watermark, REST API + MCP | AR$ 69.900 | US$ 49 | Marketing agencies & community managers |
 
-Try it free with your own product photo (no card, no sign-up): [https://videosparanegocios.com.ar/](https://videosparanegocios.com.ar/)
+Try it free with your own product photo (no card, no sign-up): [https://videosparanegocios.com/](https://videosparanegocios.com/)
 
 ---
 
 ## License
 
-MIT — [VideosParaNegocios](https://videosparanegocios.com.ar/)
+MIT — [VideosParaNegocios](https://videosparanegocios.com/)

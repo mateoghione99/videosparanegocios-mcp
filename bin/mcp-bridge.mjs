@@ -1,11 +1,11 @@
 #!/usr/bin/env node
 // Zero-dependency stdio <-> Streamable HTTP MCP bridge for VideosParaNegocios.
 // Connects Claude Desktop, Cursor, Windsurf, VS Code, and local MCP clients
-// directly to https://videosparanegocios.com.ar/api/mcp (JSON-RPC 2.0).
+// directly to https://videosparanegocios.com/api/mcp (JSON-RPC 2.0).
 
 import { createInterface } from 'node:readline';
 
-const ENDPOINT = (process.env.VPN_MCP_URL || 'https://videosparanegocios.com.ar/api/mcp').trim();
+const ENDPOINT = (process.env.VPN_MCP_URL || 'https://videosparanegocios.com/api/mcp').trim();
 
 async function forward(rawLine) {
   const line = rawLine.trim();

@@ -1,6 +1,6 @@
 {
   "name": "videosparanegocios-mcp",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "description": "Official MCP server bridge & CLI for VideosParaNegocios — turn 1 product photo into 3 distinct video ads (one with an AI-generated presenter who speaks), a story, a longer cut and 4 photos (16 countries + B2B white-label API).",
   "type": "module",
   "bin": {
@@ -25,7 +25,7 @@
     "latam",
     "videosparanegocios"
   ],
-  "homepage": "https://videosparanegocios.com.ar/mcp",
+  "homepage": "https://videosparanegocios.com/mcp",
   "repository": {
     "type": "git",
     "url": "https://github.com/mateoghione99/videosparanegocios-mcp.git"
